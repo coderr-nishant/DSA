@@ -1,12 +1,6 @@
 class Solution {
     public String removeDuplicateLetters(String s) {
-        HashMap<Character,Integer>firstOccurrence=new HashMap<>();
         HashMap<Character,Integer>lastOccurrence=new HashMap<>();
-        for(int i=0;i<s.length();i++){
-            if(!firstOccurrence.containsKey(s.charAt(i))){
-                firstOccurrence.put(s.charAt(i),i);
-            }
-        }
         for(int i=s.length()-1;i>=0;i--){
             if(!lastOccurrence.containsKey(s.charAt(i))){
                 lastOccurrence.put(s.charAt(i),i);
