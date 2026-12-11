@@ -1,5 +1,5 @@
 class Solution {
-    public static void combination(int arr[],int idx,int k, HashSet<List<Integer>> set, List<Integer> list){
+    public static void combination(int arr[],int idx,int k, List<List<Integer>> set, List<Integer> list){
         if(list.size()==k){
             set.add(new ArrayList<>(list));
             return;
@@ -24,11 +24,12 @@ class Solution {
         for(int i=0;i<n;i++){
             arr[i]=i+1;
         }
-        HashSet<List<Integer>> set=new HashSet<>();
+        // HashSet<List<Integer>> set=new HashSet<>();
         List<Integer> list=new ArrayList<>();
+        List<List<Integer>> set=new ArrayList<>();
         combination(arr,0,k,set,list);
-        List<List<Integer>> ans=new ArrayList<>(set);
+        // List<List<Integer>> ans=new ArrayList<>(set);
         
-        return ans;
+        return set;
     }
 }
